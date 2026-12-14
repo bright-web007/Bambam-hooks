@@ -3,7 +3,7 @@ import { PHONE, SOCIAL, WHATSAPP } from "@/lib/data";
 export const metadata = { title: "Contact | Bam Bam Hooks" };
 const FAQ = [
   ["How do I place an order?", "Message us on WhatsApp with the piece you love, your size and your colours, and we will take it from there."],
-  ["Do you make custom pieces?", "Yes. We create personalised designs. Tell us your idea, your measurements and your colours."],
+  ["Do you make custom pieces?", "Yes. Use our custom order builder to choose your piece, size and colours, and it sends everything to us on WhatsApp."],
   ["What do you make?", "Crochet tops and dresses, bags, accessories and personalised designs, all made by hand."],
   ["Can I get a refund?", "Only if crafting has not started and you ask within 48 hours of confirmed payment. See our refund policy for details."],
 ];

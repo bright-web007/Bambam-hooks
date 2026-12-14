@@ -28,3 +28,18 @@ html { scroll-behavior: smooth; }
   .reveal.in { opacity: 1; transform: none; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .thread { stroke-dashoffset: 0; } .menu-link { opacity: 1; transform: none; } }
+
+.sw { background-size: cover; background-position: center; background-color: #ccc; }
+.sw-royal { background-image: url(/images/swatches/royal.jpg); }
+.sw-sky { background-image: url(/images/swatches/sky.jpg); }
+.sw-ink { background-image: url(/images/swatches/ink.jpg); }
+.sw-ivory { background-image: url(/images/swatches/ivory.jpg); }
+.sw-sand { background-image: url(/images/swatches/sand.jpg); }
+.sw-blush { background-image: url(/images/swatches/blush.jpg); }
+.sw-terracotta { background-image: url(/images/swatches/terracotta.jpg); }
+.sw-sage { background-image: url(/images/swatches/sage.jpg); }
+.sw-butter { background-image: url(/images/swatches/butter.jpg); }
+.sw-lilac { background-image: url(/images/swatches/lilac.jpg); }
+.stripe { height: 5px; background: linear-gradient(90deg, #0B2C8F 0 25%, #E9B1B4 25% 50%, #F5D778 50% 75%, #9DC29A 75%); }
+.float2 { animation: float 9s ease-in-out -3s infinite; }
+.float3 { animation: float 7s ease-in-out -5s infinite; }
